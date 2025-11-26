@@ -1,0 +1,6 @@
+TTname = input("enter your name:")
+age = int(input("enter your age:"))
+surname= input("enter your surname:")
+gender=input("enter your gender:")
+id=int(input("enter your id:"))
+print(f"hello {name},{surname},{gender},{id}, your age {age} years old,have a good day!")
